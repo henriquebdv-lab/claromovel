@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "DwY+hJ7OWy+4D042fxsvMRgfEyJGJco72pg3g/Q8HqU=",
+  "Source": "EstacaoMovelClaro",
+  "BasePath": "_content/EstacaoMovelClaro",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "EstacaoMovelClaro\\wwwroot",
+      "Source": "EstacaoMovelClaro",
+      "ContentRoot": "E:\\estacaomovelclaro\\wwwroot\\",
+      "BasePath": "_content/EstacaoMovelClaro",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "E:\\estacaomovelclaro\\wwwroot\\css\\site.css",
+      "SourceId": "EstacaoMovelClaro",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\estacaomovelclaro\\wwwroot\\",
+      "BasePath": "_content/EstacaoMovelClaro",
+      "RelativePath": "css/site.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "E:\\estacaomovelclaro\\wwwroot\\js\\planilha.js",
+      "SourceId": "EstacaoMovelClaro",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\estacaomovelclaro\\wwwroot\\",
+      "BasePath": "_content/EstacaoMovelClaro",
+      "RelativePath": "js/planilha.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\planilha.js"
+    }
+  ]
+}

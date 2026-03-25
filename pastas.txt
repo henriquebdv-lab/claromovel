@@ -1,0 +1,268 @@
+AAA Planilha Padrão Exemplo de Ocupação
+AAT Abatiá
+ADU Agudos do Sul
+AEE Ampere
+AND Andirá
+AOA Altônia
+AOL Antônio Olinto
+AON Antonina
+APA Alto Paraná
+APO Arapoti
+APS Arapongas
+APU Apucarana
+ASD Assis Chateaubriand
+ASS Assaí
+ATG Astorga
+ATQ Alto Piquiri
+ATT Almirante Tamandaré
+AUC Araucária
+AUN Araruna
+AVL Alvorada do Sul
+BAC Barracão
+BBF Barbosa Ferraz
+BEN GUARACI
+BGY Braganey
+BLV Balsa Nova
+BNT Bandeirantes
+BSU Bom Sucesso
+BUV Bocaiuva do Sul
+BVC Boa Vista da Aparecida
+BVP Bela Vista do Paraíso
+BZI Borrazópolis
+CAB Cambé
+CAK Contenda
+CAMG Campo Magro
+CAT Castro
+CAZ Céu Azul
+CBL Corbélia
+CBQ Carambeí
+CBR Cambará
+CBX Colombo
+CBY Cândido de Abreu
+CDH Cidade Gaúcha
+CDQ Candói
+CDV Catanduvas
+CFN Califórnia
+CFW Cafelândia
+CGH Congonhinhas
+CHZ Chopinzinho
+CKG Campina Grande do Sul
+CLD Clevelândia
+CLG Campo Largo
+CLL Carlópolis
+CLO Colorado
+CMB Cambira
+CMK Conselheiro Mairinck
+CML Campina da Lagoa
+CNE Cianorte
+CNM Capanema
+CPM Campo Mourão
+CPP Cornélio Procópio
+CQS Capitão Leônidas Marques
+CRZ Cerro Azul
+CSC Cascavel
+CTA Curitiba
+CUL Centenário do Sul
+CVV Coronel Vivida
+CXN Campo do Tenente
+CYV Curiúva
+CZC Cruz Machado
+CZG Cruzeiro do Iguaçu
+CZT Cruzeiro do Oeste
+DRG Doutor Camargo
+DRU Doutor Ulysses
+DUI Douradina
+DVZ Dois Vizinhos
+EBT Engenheiro Beltrão
+EEQ Enéas Marques
+ESAL Espigão Alto do Iguaçu
+FGA Figueira
+FLI Floraí
+FMS Formosa do Oeste
+FNB Francisco Beltrão
+FOS Florestópolis
+FOZ Foz do Iguaçu
+FRV Francisco Alves
+FSR Flor da Serra do Sul
+FXL Faxinal
+FZJR FOZ DO JORDÃO
+FZR Fazenda Rio Grande
+GDE Grandes Rios
+GIA Guaíra
+GNC General Carneiro
+GNU Guaraniaçu
+GRE Goioerê
+GRP Guarapuava
+GTU Guaratuba
+HRS Honório Serpa
+IBF Ibema
+IBT Ibaiti
+ICM Icaraíma
+ICW Iguaraçu
+IET Iretama
+IIL Itaipulândia
+IJR Itapejara D'Oeste
+IMB Itambaracá
+IME Itambé
+INM Inácio Martins
+IOR Ibiporã
+IPO Iporã
+IRI Irati
+ITP Itaperuçu
+IUV Imbituva
+IVP Ivaiporã
+IVY Ivaí
+IYA Ipiranga
+IZU Imbaú
+JDG Jardim Alegre
+JDS Jandaia do Sul
+JGP Jaguapitã
+JIV Jaguariaíva
+JQA Joaquim Távora
+JSA Jussara
+JST Jesuítas
+JUR Japurá
+JZN Jataizinho
+JZO Jacarezinho
+KGL Cantagalo
+LDA Londrina
+LDE LINDOESTE
+LJS Laranjeiras do Sul
+LLS Leópolis
+LND Loanda
+LPA Lapa
+LPP Lupionópolis
+LUD Lunardelli
+MAP Mariópolis
+MCK Mercedes
+MDG Mandaguari
+MDN Medianeira
+MDT Mandirituba
+MES Morretes
+MFA Mafra (RENAP)
+MGA Maringá
+MGC Mandaguaçu
+MLA Marilândia do Sul
+MLE Marmeleiro
+MLL Mallet
+MLW Missal
+MLZ Mariluz
+MMR Mamborê
+MNR Manoel Ribas
+MOS Matinhos
+MQS Mauá da Serra
+MRH Marechal Cândido Rondon
+MRV Marialva
+MSL Moreira Sales
+MTD Matelândia
+MUH Mangueirinha
+MWR (Vazio)
+NAA Nova Aurora
+NEA Nova Esperança
+NED Nova Esperança do Sudoeste
+NFA Nova Fátima
+NLD Nova Londrina
+NLJ Nova Laranjeiras
+NLM Nova Olímpia
+NPI Nova Prata do Iguaçu
+NSG Nossa Senhora das Graças
+NSR Nova Santa Rosa
+NVU Nova Cantu
+ORG Ortigueira
+OVO Ouro Verde do Oeste
+PBC Pato Branco
+PBR Peabiru
+PDT Prudentópolis
+PEI Palmeira
+PGO Ponta Grossa
+PHL Pinhalão
+PHO Pinhão
+PIG Pitanga
+PIO Paraíso do Norte
+PIS Piraí do Sul
+PIY Paranacity
+PLF Paulo Frontin
+PLM Palmas
+PLPR Pontal do Paraná
+PML Palmital
+PNG Paranaguá
+PNIS Pinhais
+PNT Planalto
+PNU Paiçandu
+POM Primeiro de Maio
+POT Palotina
+PQA Piraquara
+PRA Pérola
+PRU Porecatu
+PUF Paula Freitas
+PVA Paranavaí
+PYE Piên
+QBS Quatro Barras
+QDN Quitandinha
+QIG Quedas do Iguaçu
+QNE Querência do Norte
+QTG Quatiguá
+QTP Quatro Pontes
+RBC Ribeirão Claro
+RBL Rio Branco do Sul
+RDN Rondon
+REB Rebouças
+RESE Reserva do Iguaçu
+RLA Rolândia
+RLZ Realeza
+RON Rio Negro
+ROO Roncador
+RRV Reserva
+RZL Rio Azul
+SAR Sarandi
+SAY São Sebastião da Amoreira
+SCD São Carlos do Ivaí
+SDY Sabáudia
+SED São Jorge do Ivaí
+SEN São Jerônimo da Serra
+SFF Santa Maria do Oeste
+SGX Sengés
+SHA Santa Helena
+SHW Santa Terezinha do Itaipu
+SIF São João do Triunfo
+SJI São João do Ivaí
+SJP São José dos Pinhais
+SJX São João
+SKY São José das Palmeiras
+SLI São Miguel do Iguaçu
+SNM Santa Mariana
+SNP Santo Antônio da Platina
+SNV Santa Isabel do Ivaí
+SOS Sertanópolis
+SPJ SÃO PEDRO DO IGUAÇU
+SQC Siqueira Campos
+SQO Santa Tereza do Oeste
+SRJ Sertaneja
+SSL São Mateus do Sul
+SSU Santo Antônio do Sudoeste
+STF Santa Fé
+STL Salto do Lontra
+SVI São Pedro do Ivaí
+SZE Santa Izabel do Oeste
+SZO Santa Cruz de Monte Castelo
+TAMR Tamarana
+TAS (Vazio)
+TBG Tibagi
+TEB Telêmaco Borba
+TEO Terra Boa
+TJA Tapejara
+TJS Tijucas do Sul
+TKN Tunas do Paraná
+TMZ Tomazina
+TNO Tuneiras do Oeste
+TOO Toledo
+TRA Terra Rica
+TRX Terra Roxa
+TSR Três Barras
+TUO Turvo
+TXR Teixeira Soares
+UMR Umuarama
+URI Uraí
+UTA Ubiratã
+UVA União da Vitória
+WBZ Wenceslau Braz

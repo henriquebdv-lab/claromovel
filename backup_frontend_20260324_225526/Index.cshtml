@@ -1,0 +1,94 @@
+﻿@{
+    ViewData["Title"] = "Planilha Operacional";
+}
+
+<div class="row g-3">
+    <aside class="col-12 col-lg-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h6 class="card-title">Cidades</h6>
+                <input id="citySearch" class="form-control form-control-sm mb-3" placeholder="Buscar cidade..." />
+                <div id="cityList" class="tree"></div>
+            </div>
+        </div>
+    </aside>
+
+    <section class="col-12 col-lg-9">
+        <div class="card mb-3">
+            <div class="card-body">
+                <div class="context-header" id="planilhaHeader">
+                    <div class="breadcrumb-title">Cidade > Estacao > Planilha Operacional</div>
+                    <div class="context-main">
+                        <h5 class="mb-1">Selecione uma estacao</h5>
+                        <small class="text-muted">Escolha uma estacao no painel esquerdo para abrir a planilha.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <div class="card-body">
+                <div class="row g-2 align-items-end">
+                    <div class="col-6 col-md-2">
+                        <label class="form-label small">Cliente</label>
+                        <input id="filterCliente" class="form-control form-control-sm" placeholder="Filtrar" />
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <label class="form-label small">Estacao</label>
+                        <input id="filterEstacao" class="form-control form-control-sm" placeholder="Filtrar" />
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <label class="form-label small">Porta</label>
+                        <input id="filterPorta" class="form-control form-control-sm" placeholder="Filtrar" />
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <label class="form-label small">IP</label>
+                        <input id="filterIp" class="form-control form-control-sm" placeholder="Filtrar" />
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <label class="form-label small">CIR</label>
+                        <input id="filterCir" class="form-control form-control-sm" placeholder="Filtrar" />
+                    </div>
+                    <div class="col-6 col-md-2">
+                        <label class="form-label small">Designacao</label>
+                        <input id="filterDesignacao" class="form-control form-control-sm" placeholder="Filtrar" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+            <button id="addRowBtn" class="btn btn-primary btn-sm" disabled>Adicionar Linha</button>
+            <button id="addBaseBtn" class="btn btn-outline-primary btn-sm" disabled>Cadastrar Base</button>
+            <span id="planilhaStatus" class="text-muted small"></span>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-striped table-bordered table-hover table-sm align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>POSICAO</th>
+                        <th>PORTA</th>
+                        <th data-col="poszte">POS ZTE</th>
+                        <th>IP</th>
+                        <th>CLIENTE</th>
+                        <th>ESTACAO</th>
+                        <th>DATA</th>
+                        <th>VEL</th>
+                        <th>OSWF</th>
+                        <th>CIR</th>
+                        <th>DESIGNACAO</th>
+                        <th style="min-width:120px;">ACOES</th>
+                    </tr>
+                </thead>
+                <tbody id="sheetBody">
+                    <tr class="empty-row">
+                        <td colspan="12" class="text-center text-muted">Selecione uma estacao para ver os dados.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</div>
+
+<script src="~/js/planilha.js?v=20260324-3"></script>

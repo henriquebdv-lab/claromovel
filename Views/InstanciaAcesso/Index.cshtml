@@ -1,0 +1,31 @@
+@model IEnumerable<EstacaoMovelClaro.Models.InstanciaAcesso>
+
+<h1>Instancias Acesso</h1>
+
+<p><a asp-action="Create">Criar Nova Instancia Acesso</a></p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Numero Instancia</th>
+            <th>Caminho</th>
+            <th>Banda</th>
+            <th>Estacao Entrega</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.NumeroInstancia)</td>
+                <td>@Html.DisplayFor(modelItem => item.Caminho)</td>
+                <td>@Html.DisplayFor(modelItem => item.Banda)</td>
+                <td>@(item.EstacaoEntrega != null ? item.EstacaoEntrega.Nome : "")</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id">Editar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

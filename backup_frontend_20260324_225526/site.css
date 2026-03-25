@@ -1,0 +1,72 @@
+﻿body {
+    background: #f5f6f8;
+}
+
+.app-title {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.tree-group {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 6px 10px;
+    background: #fafafa;
+    margin-bottom: 8px;
+}
+
+.tree-group summary {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.tree-children {
+    margin-top: 6px;
+    display: grid;
+    gap: 6px;
+    padding-left: 8px;
+    border-left: 2px solid #e2e8f0;
+}
+
+.tree-item {
+    background: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 6px 10px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.tree-item.active {
+    border-color: #1f6f8b;
+    background: #e6f2f6;
+    color: #1f6f8b;
+    font-weight: 700;
+}
+
+.tree-title {
+    font-weight: 600;
+}
+
+.tree-metrics {
+    display: flex;
+    gap: 8px;
+    font-size: 11px;
+    color: #6b7280;
+}
+
+.breadcrumb-title {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #6b7280;
+}
+
+.edit-row {
+    background: #fff7ed !important;
+}
+
+.col-hidden {
+    display: none !important;
+}

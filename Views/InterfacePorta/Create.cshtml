@@ -1,0 +1,38 @@
+﻿@model EstacaoMovelClaro.Models.InterfacePorta
+
+<h1>Criar Interface Porta</h1>
+
+<form asp-action="Create">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="form-group">
+        <label asp-for="Porta" class="control-label">Porta</label>
+        <input asp-for="Porta" class="form-control" />
+        <span asp-validation-for="Porta" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label class="control-label">Posicao</label>
+        <input class="form-control" value="(automatico)" readonly />
+    </div>
+    <div class="form-group">
+        <label asp-for="PosZte" class="control-label">Pos ZTE</label>
+        <input asp-for="PosZte" class="form-control" />
+        <span asp-validation-for="PosZte" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Ip" class="control-label">IP</label>
+        <input asp-for="Ip" class="form-control" />
+        <span asp-validation-for="Ip" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="InstanciaAcessoId" class="control-label">Instancia de Acesso</label>
+        <select asp-for="InstanciaAcessoId" class="form-control" asp-items="ViewBag.InstanciaAcessoId"></select>
+        <span asp-validation-for="InstanciaAcessoId" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <input type="submit" value="Criar" class="btn btn-primary" />
+    </div>
+</form>
+
+<div>
+    <a asp-action="Index">Voltar para Lista</a>
+</div>

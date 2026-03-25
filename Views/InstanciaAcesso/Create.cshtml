@@ -1,0 +1,34 @@
+@model EstacaoMovelClaro.Models.InstanciaAcesso
+
+<h1>Criar Instância Acesso</h1>
+
+<form asp-action="Create">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="form-group">
+        <label asp-for="NumeroInstancia" class="control-label">Numero da Instancia</label>
+        <input asp-for="NumeroInstancia" class="form-control" />
+        <span asp-validation-for="NumeroInstancia" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Caminho" class="control-label">Caminho</label>
+        <input asp-for="Caminho" class="form-control" />
+        <span asp-validation-for="Caminho" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Banda" class="control-label">Banda</label>
+        <input asp-for="Banda" class="form-control" />
+        <span asp-validation-for="Banda" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="EstacaoEntregaId" class="control-label">Estacao de Entrega</label>
+        <select asp-for="EstacaoEntregaId" class="form-control" asp-items="ViewBag.EstacaoEntregaId"></select>
+        <span asp-validation-for="EstacaoEntregaId" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <input type="submit" value="Criar" class="btn btn-primary" />
+    </div>
+</form>
+
+<div>
+    <a asp-action="Index">Voltar para Lista</a>
+</div>

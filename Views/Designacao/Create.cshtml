@@ -1,0 +1,54 @@
+@model EstacaoMovelClaro.Models.Designacao
+
+<h1>Criar Designação</h1>
+
+<form asp-action="Create">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="form-group">
+        <label asp-for="Data" class="control-label">Data</label>
+        <input asp-for="Data" class="form-control" type="date" />
+        <span asp-validation-for="Data" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Vel" class="control-label">Vel</label>
+        <input asp-for="Vel" class="form-control" />
+        <span asp-validation-for="Vel" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Oswf" class="control-label">OSWF</label>
+        <input asp-for="Oswf" class="form-control" />
+        <span asp-validation-for="Oswf" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Cir" class="control-label">CIR</label>
+        <input asp-for="Cir" class="form-control" />
+        <span asp-validation-for="Cir" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="DesignacaoTexto" class="control-label">Designacao</label>
+        <input asp-for="DesignacaoTexto" class="form-control" />
+        <span asp-validation-for="DesignacaoTexto" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="InterfacePortaId" class="control-label">Interface Porta</label>
+        <select asp-for="InterfacePortaId" class="form-control" asp-items="ViewBag.InterfacePortaId"></select>
+        <span asp-validation-for="InterfacePortaId" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="ClienteId" class="control-label">Cliente</label>
+        <select asp-for="ClienteId" class="form-control" asp-items="ViewBag.ClienteId"></select>
+        <span asp-validation-for="ClienteId" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="EstacaoClienteId" class="control-label">Estacao Cliente</label>
+        <select asp-for="EstacaoClienteId" class="form-control" asp-items="ViewBag.EstacaoClienteId"></select>
+        <span asp-validation-for="EstacaoClienteId" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <input type="submit" value="Criar" class="btn btn-primary" />
+    </div>
+</form>
+
+<div>
+    <a asp-action="Index">Voltar para Lista</a>
+</div>

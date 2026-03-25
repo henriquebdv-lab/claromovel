@@ -1,0 +1,23 @@
+@model IEnumerable<EstacaoMovelClaro.Models.EstacaoCliente>
+
+<h1>Estações Cliente</h1>
+
+<p><a asp-action="Create">Criar Nova Estação Cliente</a></p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Código</th>
+            <th>Cliente</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@Html.DisplayFor(modelItem => item.Codigo)</td>
+                <td>@(item.Cliente != null ? item.Cliente.Nome : "")</td>
+            </tr>
+        }
+    </tbody>
+</table>

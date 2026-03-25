@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\estacaomovelclaro\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "E:\\estacaomovelclaro\\wwwroot\\js\\planilha.js",
+      "PackagePath": "staticwebassets\\js\\planilha.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EstacaoMovelClaro.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.EstacaoMovelClaro.props",
+      "PackagePath": "build\\EstacaoMovelClaro.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.EstacaoMovelClaro.props",
+      "PackagePath": "buildMultiTargeting\\EstacaoMovelClaro.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.EstacaoMovelClaro.props",
+      "PackagePath": "buildTransitive\\EstacaoMovelClaro.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
